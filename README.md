@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./assets/dfir-banner.gif" alt="Nikolaos Kranidiotis — digital forensics and incident response" width="1120">
+  <img src="dfir-banner.gif" alt="Nikolaos Kranidiotis — digital forensics and incident response" width="1120">
 </h1>
 
 <p align="center">
@@ -22,7 +22,7 @@ This is where I share the forensic tools, notes and checklists I make for my own
 | [Crime Investigator’s Vault](https://github.com/nkranidiotis/crime-investigators-vault) | Collects tools, checklists and investigation guides for Windows, Linux, Android and iOS. |
 
 <p align="center">
-  <img src="./assets/artifact-traces.gif" alt="" width="1120">
+  <img src="./assets/artifact-trace.gif" alt="" width="1120">
 </p>
 
 ## Toolkit
